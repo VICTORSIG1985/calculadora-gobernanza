@@ -602,6 +602,7 @@ function renderResults(){
         <p class="comp-formula">IG = [IG1 + IG2 + IG3 + IG4] / 4</p>
         <p class="comp-expanded" style="color:var(--blue)">${igExp}</p>
         <p class="comp-note">Promedio aritmético de los cuatro indicadores de participación.</p>
+        <p class="comp-note" style="color:#64748b;margin-top:4px">Nota: se presenta como promedio normalizado (÷4), escala 0–1. En el modelo original de Aguirre-Sala (2019) la formulación es la suma directa IG1+IG2+IG3+IG4, escala 0–4.</p>
       </div>
       <div class="comp-bar-row">
         <span class="comp-val" style="color:var(--blue)">${f4(r.IG)}</span>
@@ -647,6 +648,7 @@ function renderResults(){
     <div class="card">
       <p style="font-weight:800;font-size:14px;margin-bottom:4px">Escala de interpretación</p>
       <p style="font-size:11px;color:#94a3b8;font-style:italic;margin-bottom:6px">Aporte original de V. Pinto (2026) — no forma parte del modelo de Aguirre-Sala (2019)</p>
+      <p style="font-size:12px;color:#dc2626;font-weight:700;margin-bottom:6px">⚠️ Los rangos son orientativos. La interpretación depende del contexto institucional, territorial e histórico analizado.</p>
       <p style="font-size:11px;color:#d97706;margin-bottom:14px;font-style:italic">⚠️ Para IG1–IG4, IG e IC, el rango es 0–1. Para el ICG el valor máximo teórico depende de Ppp: a mayor número de programas planeados, menor será el ICG máximo alcanzable. No aplicar la escala general al ICG sin considerar este límite.</p>
       ${[['#16a34a','0.75 – 1.00','ALTO','Gobernanza participativa consolidada'],
          ['#2563eb','0.50 – 0.74','MEDIO-ALTO','Avances significativos con brechas menores'],
